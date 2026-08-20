@@ -1,0 +1,28 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 34px 42px;
+  background: #071b33;
+  color: white;
+}
+
+.footer strong {
+  font-size: 1.05rem;
+}
+
+.footer p {
+  margin: 7px 0 0;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.footer small {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+@media (max-width: 620px) {
+  .footer {
+    flex-direction: column;
+    padding: 28px 18px;
+  }
+}

@@ -1,0 +1,142 @@
+.contato {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 96px max(24px, calc((100vw - 1180px) / 2));
+  background: #edf5fb;
+}
+
+.contato-introducao h2 {
+  margin: 0;
+  color: #102b4e;
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  letter-spacing: -0.06em;
+  line-height: 1.03;
+}
+
+.contato-introducao p:last-child {
+  color: #52667d;
+  line-height: 1.7;
+}
+
+.contato-painel {
+  min-height: 360px;
+  padding: 28px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 16px 32px rgba(16, 43, 78, 0.08);
+}
+
+.contato-vazio {
+  display: grid;
+  min-height: 300px;
+  place-content: center;
+  text-align: center;
+}
+
+.contato-vazio strong {
+  color: #102b4e;
+  font-size: 1.3rem;
+}
+
+.contato-vazio p {
+  color: #6b7d90;
+}
+
+.modelo-selecionado {
+  padding: 14px;
+  border-radius: 12px;
+  background: #edf5fb;
+}
+
+.modelo-selecionado span,
+.modelo-selecionado strong {
+  display: block;
+}
+
+.modelo-selecionado span {
+  color: #60758a;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.modelo-selecionado strong {
+  margin-top: 6px;
+  color: #102b4e;
+  font-size: 1.25rem;
+}
+
+.contato form {
+  display: grid;
+  gap: 16px;
+}
+
+.contato label {
+  display: grid;
+  gap: 6px;
+  color: #102b4e;
+  font-weight: 800;
+}
+
+.contato input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c6d4e1;
+  border-radius: 9px;
+  color: #102b4e;
+  background: white;
+}
+
+.contato button {
+  padding: 13px;
+  border: 0;
+  border-radius: 999px;
+  background: #0068b5;
+  color: white;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.contato button:hover {
+  background: #004f8a;
+}
+
+.mensagem-sucesso {
+  display: grid;
+  min-height: 300px;
+  place-content: center;
+  text-align: center;
+}
+
+.mensagem-sucesso span {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #daf5df;
+  color: #1a7f37;
+  font-size: 1.8rem;
+}
+
+.mensagem-sucesso h3 {
+  margin: 18px 0 8px;
+  color: #102b4e;
+  font-size: 1.5rem;
+}
+
+.mensagem-sucesso p {
+  color: #60758a;
+  line-height: 1.6;
+}
+
+@media (max-width: 780px) {
+  .contato {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 68px 18px;
+  }
+}

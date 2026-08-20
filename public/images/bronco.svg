@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f8eedf"/>
+      <stop offset="100%" stop-color="#f8fbfd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <circle cx="260" cy="308" r="52" fill="#102b4e"/>
+  <circle cx="568" cy="308" r="52" fill="#102b4e"/>
+  <circle cx="260" cy="308" r="24" fill="#dfe7ee"/>
+  <circle cx="568" cy="308" r="24" fill="#dfe7ee"/>
+  <path d="M125 289 L177 230 Q200 210 250 202 L402 184 Q447 180 490 208 L560 246 L655 258 Q692 264 698 300 L694 318 L624 318 Q613 260 568 254 Q520 250 506 318 L325 318 Q315 262 264 254 Q216 250 198 318 L128 318 Z" fill="#af6e23"/>
+  <path d="M284 208 L405 194 Q439 190 471 212 L516 242 L274 242 Z" fill="#b9d4e7"/>
+  <path d="M406 195 L470 212 L513 242 L418 242 Z" fill="#dceaf4"/>
+  <rect x="620" y="272" width="50" height="10" rx="4" fill="#ffe082"/>
+  <text x="36" y="65" fill="#102b4e" font-family="Arial, sans-serif" font-size="34" font-weight="700">Bronco Sport</text>
+  <text x="38" y="102" fill="#49657e" font-family="Arial, sans-serif" font-size="18">Imagem ilustrativa para projeto didático</text>
+</svg>

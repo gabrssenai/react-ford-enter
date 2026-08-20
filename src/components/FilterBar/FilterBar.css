@@ -1,0 +1,24 @@
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 28px 0 34px;
+}
+
+.filtro {
+  padding: 10px 16px;
+  border: 1px solid #cad7e4;
+  border-radius: 999;
+  background: white;
+  color: #102b4e;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.filtro:hover,
+.filtro:ativo {
+  border-color: #0068b5;
+  background: #0068b5;
+  color: white;
+}

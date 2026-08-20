@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "modelo": "Ranger Black",
+    "categoria": "Picape",
+    "ano": 2026,
+    "preco": 249990,
+    "imagem": "/images/ranger.svg",
+    "descricao": "Picape robusta, conectada e preparada para trajetos urbanos ou viagens."
+  },
+  {
+    "id": 2,
+    "modelo": "Territory Titanium",
+    "categoria": "SUV",
+    "ano": 2026,
+    "preco": 209990,
+    "imagem": "/images/territory.svg",
+    "descricao": "SUV com foco em conforto, tecnologia e espaço para toda a família."
+  },
+  {
+    "id": 3,
+    "modelo": "Mustang GT",
+    "categoria": "Performance",
+    "ano": 2026,
+    "preco": 529000,
+    "imagem": "/images/mustang.svg",
+    "descricao": "Design esportivo e desempenho marcante para uma experiência diferenciada."
+  },
+  {
+    "id": 4,
+    "modelo": "Maverick Lariat",
+    "categoria": "Picape",
+    "ano": 2026,
+    "preco": 239990,
+    "imagem": "/images/maverick.svg",
+    "descricao": "Versatilidade, porte intermediário e praticidade para diferentes rotinas."
+  },
+  {
+    "id": 5,
+    "modelo": "Bronco Sport",
+    "categoria": "SUV",
+    "ano": 2026,
+    "preco": 269990,
+    "imagem": "/images/bronco.svg",
+    "descricao": "SUV de personalidade forte, adequado para aventura e uso cotidiano."
+  },
+  {
+    "id": 6,
+    "modelo": "Mustang Mach-E",
+    "categoria": "Performance",
+    "ano": 2026,
+    "preco": 489990,
+    "imagem": "/images/mache.svg",
+    "descricao": "Tecnologia elétrica, aceleração responsiva e visual moderno."
+  }
+]

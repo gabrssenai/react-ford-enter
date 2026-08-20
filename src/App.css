@@ -1,0 +1,93 @@
+main {
+  display: block;
+}
+
+.catalogo {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 88px 24px;
+}
+
+.catalogo-cabecalho {
+  max-width: 720px;
+  margin-bottom: 28px;
+}
+
+.rotulo {
+  margin: 0 0 8px;
+  color: #0068b5;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.catalogo h2 {
+  margin: 0;
+  color: #102b4e;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.05;
+}
+
+.catalogo-cabecalho p:last-child {
+  margin: 16px 0 0;
+  color: #52667d;
+  line-height: 1.7;
+}
+
+.mensagem-status {
+  padding: 20px;
+  border-radius: 12px;
+  background: #eef5fb;
+  color: #102b4e;
+}
+
+.erro {
+  background: #fff0f0;
+  color: #9b1c1c;
+}
+
+.faixa-informativa {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #102b4e;
+  color: white;
+}
+
+.faixa-informativa div {
+  min-height: 140px;
+  padding: 30px 28px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  box-sizing: border-box;
+}
+
+.faixa-informativa strong,
+.faixa-informativa span {
+  display: block;
+}
+
+.faixa-informativa strong {
+  margin-bottom: 10px;
+  font-size: 1.06rem;
+}
+
+.faixa-informativa span {
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.55;
+}
+
+@media (max-width: 780px) {
+  .catalogo {
+    padding: 64px 18px;
+  }
+
+  .faixa-informativa {
+    grid-template-columns: 1fr;
+  }
+
+  .faixa-informativa div {
+    min-height: auto;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}

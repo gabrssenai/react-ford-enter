@@ -1,0 +1,114 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  gap: 28px;
+  padding: 0 42px;
+  border-bottom: 1px solid #d6e0ea;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  color: #102b4e;
+  text-decoration: none;
+}
+
+.logo-marca {
+  font-size: 1.24rem;
+  font-style: italic;
+  font-weight: 900;
+  letter-spacing: -0.08em;
+}
+
+.logo-complemento {
+  color: #0068b5;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-left: auto;
+}
+
+.navbar-menu a {
+  color: #102b4e;
+  font-size: 0.94rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar-menu a:hover {
+  color: #0068b5;
+}
+
+.navbar-botao {
+  padding: 11px 18px;
+  border-radius: 999px;
+  background: #0068b5;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.navbar-botao:hover {
+  background: #004f8a;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: #102b4e;
+  cursor: pointer;
+  font-size: 1.6rem;
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    min-height: 64px;
+    padding: 0 18px;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .navbar-botao {
+    display: none;
+  }
+
+  .navbar-menu {
+    position: absolute;
+    top: 64px;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    gap: 0;
+    border-bottom: 1px solid #d6e0ea;
+    background: white;
+  }
+
+  .navbar-menu.aberto {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .navbar-menu a {
+    padding: 18px;
+    border-top: 1px solid #edf1f5;
+  }
+}
