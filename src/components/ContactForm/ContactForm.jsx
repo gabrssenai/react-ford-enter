@@ -23,7 +23,8 @@ function ContactForm({ veiculoSelecionado }) {
     })
   }
 
-  function enviarFormulario(evento) {
+  async function enviarFormulario(evento) {
+    const resposta = await fetch()
     evento.preventDefault()
 
     if (

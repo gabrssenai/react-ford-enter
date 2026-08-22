@@ -8,7 +8,7 @@
   padding: 72px max(24px, calc((100vw - 1180px) / 2));
   background:
     linear-gradient(120deg, rgba(16, 43, 78, 0.98), rgba(16, 43, 78, 0.8)),
-    url("/images/ranger.svg") center / cover;
+    url("/images/ranger.jpg") center / cover;
   color: white;
 }
 
